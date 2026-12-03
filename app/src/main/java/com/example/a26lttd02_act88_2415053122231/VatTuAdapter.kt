@@ -2,6 +2,7 @@ package com.example.a26lttd02_act88_2415053122231
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
+import android.view.View
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
 
@@ -27,4 +28,3 @@ class VatTuAdapter(
         holder.itemView.setOnClickListener { onClick(v.maVatTu_2231) }
     }
     }
-}
