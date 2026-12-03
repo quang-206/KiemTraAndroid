@@ -7,25 +7,25 @@
 
     <EditText
         android:id="@+id/edtMaQuay"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Ma quay"
    />
     <EditText
         android:id="@+id/edtTenVatTu"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Ten vat tu"
    />
     <EditText
         android:id="@+id/edtTonDau"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Ton dau (1-9)"
    />
     <Button
         android:id="@+id/btnThem"
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Them"
    />
