@@ -47,10 +47,10 @@ class MainActivity : AppCompatActivity() {
         AlertDialog.Builder(this)
             .setTitle(v.maVatTu_2231)
             .setMessage(
-                "Ma: ${v.maVatTu_2231}" +
-                "Ten: ${v.tenVatTu_2231}" +
-                "Viet tat: ${v.tenVietTat_2231}" +
-                "Ton dau: ${v.tonDau_2231} +" +
+                "Ma: ${v.maVatTu_2231}\n" +
+                "Ten: ${v.tenVatTu_2231}\n" +
+                "Viet tat: ${v.tenVietTat_2231}\n" +
+                "Ton dau: ${v.tonDau_2231}\n" +
                 "Nhom: ${v.nhomTon_2231}"
             ).setPositiveButton("Dong", null)
             .show()
